@@ -1,8 +1,8 @@
 # Boost X — @kale_zyy
 
-[![Boost X bounty](https://make.fun/bounty/boost-x-daily-20261222-2000/badge.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000)
-[![Boost X entry](https://make.fun/bounty/boost-x-daily-20261222-2000/badge.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000)
-[![Boost X daily](https://make.fun/bounty/boost-x-daily-20261222-2000/badge.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000)
+[![make.fun · boost-x-daily-20261222-2000](https://make.fun/badge/boost-x-daily-20261222-2000.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261222-2000/zyy2169969551-hash/boost-x-20261222-2000-kale/rank.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261222-2000/zyy2169969551-hash/boost-x-20261222-2000-kale/reward.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 
 Entry for make.fun Boost X bounty boost-x-daily-20261222-2000 ($100, 50 places, ends 2026-12-23 20:00 UTC), account [@kale_zyy](https://x.com/kale_zyy).
 
